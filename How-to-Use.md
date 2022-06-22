@@ -1,4 +1,10 @@
+# Installing Sim Comparison Tool
+* Unzip the zip file and double click on installer.bat
+    * Installation is pretty much instant
+* content folder and installer.bat are no longer required after installation
+
 # Opening Sim Comparison Tool
+* Make sure you have openjdk version 18 installed
 * Double click on the jar file to run the app.
 * If it doesn't work \
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1. Make sure Java is in system environment variable. Google if you don't know how to do that \
